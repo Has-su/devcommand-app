@@ -1,5 +1,19 @@
 [
   {
+    "backupId": "20261207-215514-6d21a1",
+    "relativePath": ".github/workflows/deploy.yml",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-215514-6d21a1/.github/workflows/deploy.yml",
+    "createdAt": 1796680514611,
+    "originalSizeBytes": 709
+  },
+  {
+    "backupId": "20261207-215226-04bbc5",
+    "relativePath": "package.json",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-215226-04bbc5/package.json",
+    "createdAt": 1796680346393,
+    "originalSizeBytes": 652
+  },
+  {
     "backupId": "20261207-213259-32f7b8",
     "relativePath": "src/pages/DashboardPage.tsx",
     "backupRelativePath": ".ai-studio-bridge/backups/20261207-213259-32f7b8/src/pages/DashboardPage.tsx",
