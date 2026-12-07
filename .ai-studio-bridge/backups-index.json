@@ -1,5 +1,124 @@
 [
   {
+    "backupId": "20261207-224721-876e4c",
+    "relativePath": "src/pages/SettingsPage.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224721-876e4c/src/pages/SettingsPage.tsx",
+    "createdAt": 1796683641630,
+    "originalSizeBytes": 1205
+  },
+  {
+    "backupId": "20261207-224721-812f41",
+    "relativePath": "src/pages/NotesPage.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224721-812f41/src/pages/NotesPage.tsx",
+    "createdAt": 1796683641621,
+    "originalSizeBytes": 1420
+  },
+  {
+    "backupId": "20261207-224721-0e105d",
+    "relativePath": "src/pages/IdeasPage.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224721-0e105d/src/pages/IdeasPage.tsx",
+    "createdAt": 1796683641614,
+    "originalSizeBytes": 2505
+  },
+  {
+    "backupId": "20261207-224721-e00d54",
+    "relativePath": "src/pages/DashboardPage.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224721-e00d54/src/pages/DashboardPage.tsx",
+    "createdAt": 1796683641602,
+    "originalSizeBytes": 1516
+  },
+  {
+    "backupId": "20261207-224558-f746c6",
+    "relativePath": "src/components/workspace/SessionForm.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224558-f746c6/src/components/workspace/SessionForm.tsx",
+    "createdAt": 1796683558881,
+    "originalSizeBytes": 1718
+  },
+  {
+    "backupId": "20261207-224558-7d1b56",
+    "relativePath": "src/components/workspace/FeaturesTab.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224558-7d1b56/src/components/workspace/FeaturesTab.tsx",
+    "createdAt": 1796683558875,
+    "originalSizeBytes": 3481
+  },
+  {
+    "backupId": "20261207-224558-80273e",
+    "relativePath": "src/components/tasks/KanbanBoard.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224558-80273e/src/components/tasks/KanbanBoard.tsx",
+    "createdAt": 1796683558867,
+    "originalSizeBytes": 1368
+  },
+  {
+    "backupId": "20261207-224558-77bfb6",
+    "relativePath": "src/components/layout/Sidebar.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224558-77bfb6/src/components/layout/Sidebar.tsx",
+    "createdAt": 1796683558858,
+    "originalSizeBytes": 2190
+  },
+  {
+    "backupId": "20261207-224512-398ae6",
+    "relativePath": "src/components/ui/select.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224512-398ae6/src/components/ui/select.tsx",
+    "createdAt": 1796683512864,
+    "originalSizeBytes": 509
+  },
+  {
+    "backupId": "20261207-224512-3e0c03",
+    "relativePath": "src/services/github/sync-engine.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224512-3e0c03/src/services/github/sync-engine.ts",
+    "createdAt": 1796683512856,
+    "originalSizeBytes": 1179
+  },
+  {
+    "backupId": "20261207-224512-7cbe01",
+    "relativePath": "src/services/data-service.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224512-7cbe01/src/services/data-service.ts",
+    "createdAt": 1796683512845,
+    "originalSizeBytes": 1784
+  },
+  {
+    "backupId": "20261207-224512-cb0fe9",
+    "relativePath": "src/store/app-store.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224512-cb0fe9/src/store/app-store.ts",
+    "createdAt": 1796683512835,
+    "originalSizeBytes": 4161
+  },
+  {
+    "backupId": "20261207-224348-e265d0",
+    "relativePath": "src/store/app-store.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224348-e265d0/src/store/app-store.ts",
+    "createdAt": 1796683428967,
+    "originalSizeBytes": 4217
+  },
+  {
+    "backupId": "20261207-224348-6aecb4",
+    "relativePath": "src/types/index.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224348-6aecb4/src/types/index.ts",
+    "createdAt": 1796683428957,
+    "originalSizeBytes": 720
+  },
+  {
+    "backupId": "20261207-224239-c26336",
+    "relativePath": "src/store/app-store.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224239-c26336/src/store/app-store.ts",
+    "createdAt": 1796683359804,
+    "originalSizeBytes": 1292
+  },
+  {
+    "backupId": "20261207-224126-efa4a9",
+    "relativePath": "src/services/storage/storage-service.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-224126-efa4a9/src/services/storage/storage-service.ts",
+    "createdAt": 1796683286657,
+    "originalSizeBytes": 2041
+  },
+  {
+    "backupId": "20261207-223830-861c03",
+    "relativePath": "package.json",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-223830-861c03/package.json",
+    "createdAt": 1796683110225,
+    "originalSizeBytes": 806
+  },
+  {
     "backupId": "20261207-215514-6d21a1",
     "relativePath": ".github/workflows/deploy.yml",
     "backupRelativePath": ".ai-studio-bridge/backups/20261207-215514-6d21a1/.github/workflows/deploy.yml",

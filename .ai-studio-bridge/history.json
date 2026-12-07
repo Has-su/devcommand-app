@@ -1,5 +1,264 @@
 [
   {
+    "id": "1796683704410-fdba5a",
+    "batchId": "705eb3ea-f9ca-40f2-ac43-0f9a5630fa48",
+    "responseHash": "3a9ec4dbb8dde79465193608588ce94ee5c2eb505bcb2188fc811e62d694b17c",
+    "timestamp": 1796683704411,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "postcss.config.js",
+        "action": "created"
+      }
+    ],
+    "createdCount": 1,
+    "updatedCount": 0,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 1, updated 0, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683641633-5b4cec",
+    "batchId": "440b3950-967d-468b-8e85-92b4da31e660",
+    "responseHash": "2a870a1d6a3bb0786a376b678098360224f268696d81481f010f68d6129e2837",
+    "timestamp": 1796683641633,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/pages/DashboardPage.tsx",
+        "action": "updated",
+        "backupId": "20261207-224721-e00d54"
+      },
+      {
+        "relativePath": "src/pages/IdeasPage.tsx",
+        "action": "updated",
+        "backupId": "20261207-224721-0e105d"
+      },
+      {
+        "relativePath": "src/pages/NotesPage.tsx",
+        "action": "updated",
+        "backupId": "20261207-224721-812f41"
+      },
+      {
+        "relativePath": "src/pages/SettingsPage.tsx",
+        "action": "updated",
+        "backupId": "20261207-224721-876e4c"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 4,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 4, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683558886-6a9818",
+    "batchId": "98d350d1-3ba6-4527-adf3-2e583d042a6c",
+    "responseHash": "574f9c830f482b5077a88fbbce6c3de21bd2d9d8374a89d54055f56da6df417f",
+    "timestamp": 1796683558886,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/components/layout/Sidebar.tsx",
+        "action": "updated",
+        "backupId": "20261207-224558-77bfb6"
+      },
+      {
+        "relativePath": "src/components/tasks/KanbanBoard.tsx",
+        "action": "updated",
+        "backupId": "20261207-224558-80273e"
+      },
+      {
+        "relativePath": "src/components/workspace/FeaturesTab.tsx",
+        "action": "updated",
+        "backupId": "20261207-224558-7d1b56"
+      },
+      {
+        "relativePath": "src/components/workspace/SessionForm.tsx",
+        "action": "updated",
+        "backupId": "20261207-224558-f746c6"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 4,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 4, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683512868-e12df5",
+    "batchId": "9b9b3741-65f2-4c01-826d-5ad1ca51f6d2",
+    "responseHash": "dbf303e50310b9edf3ec429526a0433355d24d77211147f8c544b79c44808de5",
+    "timestamp": 1796683512868,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/store/app-store.ts",
+        "action": "updated",
+        "backupId": "20261207-224512-cb0fe9"
+      },
+      {
+        "relativePath": "src/services/data-service.ts",
+        "action": "updated",
+        "backupId": "20261207-224512-7cbe01"
+      },
+      {
+        "relativePath": "src/services/github/sync-engine.ts",
+        "action": "updated",
+        "backupId": "20261207-224512-3e0c03"
+      },
+      {
+        "relativePath": "src/components/ui/select.tsx",
+        "action": "updated",
+        "backupId": "20261207-224512-398ae6"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 4,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 4, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683428976-86f652",
+    "batchId": "19feafe9-b0e7-4fe5-895a-60dc917c99ba",
+    "responseHash": "f0fb27fdcb0b602e265c7012279a94bb40558c4cba062ae54db21acf22725f16",
+    "timestamp": 1796683428976,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/types/index.ts",
+        "action": "updated",
+        "backupId": "20261207-224348-6aecb4"
+      },
+      {
+        "relativePath": "src/store/app-store.ts",
+        "action": "updated",
+        "backupId": "20261207-224348-e265d0"
+      },
+      {
+        "relativePath": "src/vite-env.d.ts",
+        "action": "created"
+      }
+    ],
+    "createdCount": 1,
+    "updatedCount": 2,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 1, updated 2, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683359811-cefcbd",
+    "batchId": "8ed446ad-2d9e-4413-b3ba-2a64d06a08e1",
+    "responseHash": "166a322ab48bd26ff720e0b802e47a13cfcb5f05f8f404d8f74b4217e0b672b6",
+    "timestamp": 1796683359811,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/store/app-store.ts",
+        "action": "updated",
+        "backupId": "20261207-224239-c26336"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 1,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 1, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683286668-6f9e2b",
+    "batchId": "b33f8433-9a06-48b7-9b40-f546c13c6b93",
+    "responseHash": "1d4bb65ce5ca2f508585033341db294e554714a2d28ab234c50f4ad9d114969a",
+    "timestamp": 1796683286668,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "src/services/storage/storage-service.ts",
+        "action": "updated",
+        "backupId": "20261207-224126-efa4a9"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 1,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 1, skipped 0, failed 0."
+  },
+  {
+    "id": "1796683110233-281ccc",
+    "batchId": "da31bdbd-7aa2-4e04-8785-26055c72cca0",
+    "responseHash": "df999cc61af7d7858a74ec244fa96a73cceb12da81f09075bc73ef60f8acc752",
+    "timestamp": 1796683110233,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "package.json",
+        "action": "updated",
+        "backupId": "20261207-223830-861c03"
+      }
+    ],
+    "createdCount": 0,
+    "updatedCount": 1,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 0, updated 1, skipped 0, failed 0."
+  },
+  {
+    "id": "1796682820538-629a23",
+    "batchId": "145fcd4e-4d78-4178-9424-e8920de7bc84",
+    "responseHash": "6c947848269479fc4b87cc0efc0dac82fe45ceb5b0d724b92993538bd33f9a7e",
+    "timestamp": 1796682820538,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "index.html",
+        "action": "created"
+      }
+    ],
+    "createdCount": 1,
+    "updatedCount": 0,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 1, updated 0, skipped 0, failed 0."
+  },
+  {
+    "id": "1796682709076-2a05d1",
+    "batchId": "2aa83648-b7ce-4c4b-9fbe-ab463c91c1c1",
+    "responseHash": "2e186b72a3f12ff5e7345abc8f13e042acae9971ff64b199563c2d6d4d5cfbcf",
+    "timestamp": 1796682709077,
+    "workspaceName": "Devcommand",
+    "files": [
+      {
+        "relativePath": "tsconfig.json",
+        "action": "created"
+      },
+      {
+        "relativePath": "tsconfig.app.json",
+        "action": "created"
+      },
+      {
+        "relativePath": "tsconfig.node.json",
+        "action": "created"
+      }
+    ],
+    "createdCount": 3,
+    "updatedCount": 0,
+    "failedCount": 0,
+    "skippedCount": 0,
+    "status": "success",
+    "errorMessage": "Created 3, updated 0, skipped 0, failed 0."
+  },
+  {
     "id": "1796680514618-939b0c",
     "batchId": "43b5e3f9-2a39-4fcd-aa25-6822829bf003",
     "responseHash": "86200969a6eb244185741d2710180cdfd1c9d5959a63326226c9cc37cb7d8678",
