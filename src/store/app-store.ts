@@ -15,6 +15,25 @@ import { IDBStorageService } from '../services/storage/storage-service';
 import { WorkspaceData } from '../schemas/workspace.schema';
 import { SyncEngine } from '../services/github/sync-engine';
 
+const SHAS_STORAGE_KEY = 'devcommand_remote_shas';
+
+function loadStoredShas(): Record<string, string> {
+  try {
+    const raw = localStorage.getItem(SHAS_STORAGE_KEY);
+    return raw ? JSON.parse(raw) : {};
+  } catch {
+    return {};
+  }
+}
+
+function saveStoredShas(shas: Record<string, string>) {
+  try {
+    localStorage.setItem(SHAS_STORAGE_KEY, JSON.stringify(shas));
+  } catch {
+    // Ignore storage quota errors
+  }
+}
+
 interface AppState {
   projects: Project[];
   tasks: Task[];
@@ -64,6 +83,8 @@ interface AppState {
   deleteSession: (id: string) => void;
 
   performSync: () => Promise<void>;
+  forcePushToGitHub: () => Promise<void>;
+  pullFromGitHub: () => Promise<void>;
   syncToGitHub: () => Promise<void>;
 }
 
@@ -81,7 +102,7 @@ export const useAppStore = create<AppState>((set, get) => ({
 
   isLoaded: false,
   syncStatus: 'synced',
-  remoteShas: {},
+  remoteShas: loadStoredShas(),
 
   setIsLoaded: (loaded) => set({ isLoaded: loaded }),
   setSyncStatus: (status) => set({ syncStatus: status }),
@@ -243,18 +264,31 @@ export const useAppStore = create<AppState>((set, get) => ({
     })),
 
   performSync: async () => {
-    set({ syncStatus: 'saving' });
     const state = get();
+    if (state.syncStatus === 'saving') return;
+    set({ syncStatus: 'saving' });
+
     try {
-      const newSha = await SyncEngine.safeWrite(
-        '/projects.json',
-        state.projects,
-        state.remoteShas['/projects.json'] || null
+      const workspaceData: WorkspaceData = {
+        version: '1.0',
+        projects: state.projects,
+        tasks: state.tasks,
+        milestones: state.milestones,
+        phases: state.phases,
+        features: state.features,
+        notes: state.notes,
+        resources: state.resources,
+        ideas: state.ideas,
+        sessions: state.sessions,
+        activities: state.activities,
+      };
+      const updatedShas = await SyncEngine.pushWorkspace(
+        workspaceData,
+        state.remoteShas,
+        false
       );
-      set((prev) => ({
-        syncStatus: 'synced',
-        remoteShas: { ...prev.remoteShas, '/projects.json': newSha },
-      }));
+      saveStoredShas(updatedShas);
+      set({ syncStatus: 'synced', remoteShas: updatedShas });
     } catch (err: unknown) {
       const syncErr = err as { type?: string };
       if (syncErr?.type === 'CONFLICT') {
@@ -262,6 +296,53 @@ export const useAppStore = create<AppState>((set, get) => ({
       } else {
         set({ syncStatus: 'error' });
       }
+    }
+  },
+
+  forcePushToGitHub: async () => {
+    const state = get();
+    if (state.syncStatus === 'saving') return;
+    set({ syncStatus: 'saving' });
+
+    try {
+      const workspaceData: WorkspaceData = {
+        version: '1.0',
+        projects: state.projects,
+        tasks: state.tasks,
+        milestones: state.milestones,
+        phases: state.phases,
+        features: state.features,
+        notes: state.notes,
+        resources: state.resources,
+        ideas: state.ideas,
+        sessions: state.sessions,
+        activities: state.activities,
+      };
+      const updatedShas = await SyncEngine.pushWorkspace(
+        workspaceData,
+        state.remoteShas,
+        true
+      );
+      saveStoredShas(updatedShas);
+      set({ syncStatus: 'synced', remoteShas: updatedShas });
+    } catch {
+      set({ syncStatus: 'error' });
+    }
+  },
+
+  pullFromGitHub: async () => {
+    const state = get();
+    if (state.syncStatus === 'saving') return;
+    set({ syncStatus: 'saving' });
+
+    try {
+      const { data, shas } = await SyncEngine.pullWorkspace();
+      await IDBStorageService.saveWorkspace(data);
+      saveStoredShas(shas);
+      get().setData(data);
+      set({ syncStatus: 'synced', remoteShas: shas });
+    } catch {
+      set({ syncStatus: 'error' });
     }
   },
 

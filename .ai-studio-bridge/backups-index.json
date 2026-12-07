@@ -1,5 +1,54 @@
 [
   {
+    "backupId": "20261207-225432-3114b6",
+    "relativePath": "src/app/App.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225432-3114b6/src/app/App.tsx",
+    "createdAt": 1796684072843,
+    "originalSizeBytes": 833
+  },
+  {
+    "backupId": "20261207-225432-ba0eec",
+    "relativePath": "src/pages/SettingsPage.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225432-ba0eec/src/pages/SettingsPage.tsx",
+    "createdAt": 1796684072835,
+    "originalSizeBytes": 4927
+  },
+  {
+    "backupId": "20261207-225432-6465ef",
+    "relativePath": "src/components/layout/ConflictModal.tsx",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225432-6465ef/src/components/layout/ConflictModal.tsx",
+    "createdAt": 1796684072824,
+    "originalSizeBytes": 1078
+  },
+  {
+    "backupId": "20261207-225339-d9ccf4",
+    "relativePath": "src/store/app-store.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225339-d9ccf4/src/store/app-store.ts",
+    "createdAt": 1796684019615,
+    "originalSizeBytes": 8161
+  },
+  {
+    "backupId": "20261207-225339-041086",
+    "relativePath": "src/services/github/sync-engine.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225339-041086/src/services/github/sync-engine.ts",
+    "createdAt": 1796684019607,
+    "originalSizeBytes": 994
+  },
+  {
+    "backupId": "20261207-225339-5b93a5",
+    "relativePath": "src/services/github/github-client.ts",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225339-5b93a5/src/services/github/github-client.ts",
+    "createdAt": 1796684019598,
+    "originalSizeBytes": 930
+  },
+  {
+    "backupId": "20261207-225339-39581d",
+    "relativePath": ".github/workflows/deploy.yml",
+    "backupRelativePath": ".ai-studio-bridge/backups/20261207-225339-39581d/.github/workflows/deploy.yml",
+    "createdAt": 1796684019583,
+    "originalSizeBytes": 651
+  },
+  {
     "backupId": "20261207-224721-876e4c",
     "relativePath": "src/pages/SettingsPage.tsx",
     "backupRelativePath": ".ai-studio-bridge/backups/20261207-224721-876e4c/src/pages/SettingsPage.tsx",

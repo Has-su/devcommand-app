@@ -4,6 +4,7 @@ import { router } from './router';
 import { useAppStore } from '../store/app-store';
 import { IDBStorageService } from '../services/storage/storage-service';
 import { StorageIndicator } from '../components/layout/StorageIndicator';
+import { SyncIndicator } from '../components/layout/SyncIndicator';
 
 export function App() {
   const { setData, setIsLoaded } = useAppStore();
@@ -15,7 +16,7 @@ export function App() {
         setData(data);
         setIsLoaded(true);
       } catch (err) {
-        console.error("Failed to load workspace", err);
+        console.error('Failed to load workspace', err);
         setIsLoaded(true);
       }
     };
@@ -26,6 +27,7 @@ export function App() {
     <>
       <RouterProvider router={router} />
       <StorageIndicator />
+      <SyncIndicator />
     </>
   );
 }
